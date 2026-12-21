@@ -3,9 +3,11 @@ import heroImg from './assets/hero.png'
 import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
 import './App.css'
+import Left from './sections/left'
+import Right from './sections/right'
 
 function App() {
-  const [count, setCount] = useState(0)
+  const [count, setCount] = useState(0);
 
   return (
     <>
@@ -115,11 +117,13 @@ function App() {
 
       <div className="ticks"></div>
       <section id="spacer"></section> */}
-      <div className='app-wrapper bg-amber-500 h-screen'>
-        Check app container tailwind cross check
+      <div className='app-wrapper bg-amber-500 h-svh w-svh flex'>
+        {/* Check app container tailwind cross check */}
+        <Left />
+        <Right />
       </div>
     </>
   )
 }
 
-export default App
+export default App;

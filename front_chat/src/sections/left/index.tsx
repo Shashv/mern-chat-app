@@ -1,8 +1,10 @@
 import React from "react";
 const Left: React.FC = () => {
     return <>
-        Babaji protect bless
+        <div className="w-[30%] border border-amber-500">
+            Babaji protect bless left side
+        </div>
     </>
 }
 
-export default Left
+export default Left;

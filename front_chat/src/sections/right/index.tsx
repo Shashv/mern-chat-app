@@ -1,7 +1,9 @@
 import React from "react";
 const Right: React.FC = () => {
     return <>
-    Babaji
+        <div className="w-[70%]">
+            Babaji Bless left side
+        </div>
     </>
 }
 
